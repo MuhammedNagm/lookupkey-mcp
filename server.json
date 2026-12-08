@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MuhammedNagm/lookupkey",
+  "title": "LookupKey",
+  "description": "Signup fraud verdicts, email validation, IP intelligence and domain lookups behind one API key.",
+  "websiteUrl": "https://lookupkey.com",
+  "repository": {
+    "url": "https://github.com/MuhammedNagm/lookupkey-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://lookupkey.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "240x240"
+      ]
+    }
+  ],
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lookupkey.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your LookupKey API key>. Get one free (100 credits) at https://lookupkey.com",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
