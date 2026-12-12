@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.MuhammedNagm/lookupkey",
   "title": "LookupKey",
-  "description": "Signup fraud verdicts, email validation, IP intelligence and domain lookups behind one API key.",
+  "description": "Signup fraud verdicts, email, IP, phone, business, sanctions and registry checks in one API.",
   "websiteUrl": "https://lookupkey.com",
   "repository": {
     "url": "https://github.com/MuhammedNagm/lookupkey-mcp",
@@ -17,7 +17,7 @@
       ]
     }
   ],
-  "version": "1.0.1",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
